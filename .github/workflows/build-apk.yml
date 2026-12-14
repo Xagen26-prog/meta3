@@ -28,7 +28,7 @@ jobs:
           test -f www/index.html || (echo "NO www/index.html after unzip!" && exit 1)
       - name: Install Capacitor
         run: |
-          npm install @capacitor/cli @capacitor/core
+          npm install @capacitor/cli @capacitor/core @capacitor/android
           npx cap add android
           npx cap sync android
           ls -la android
